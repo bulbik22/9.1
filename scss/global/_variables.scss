@@ -1,0 +1,21 @@
+// Цвета
+
+$color-white: #ffffff;
+$color-black: #000000;
+$color-royal-blue: #3C52E6;
+
+$color-black-20: rgba($color-black, 0.2);
+$color-royal-blue-90: rgba($color-royal-blue, 0.9);
+
+// Шрифты
+
+$ff-norms: "TTNormsPro", "Arial", sans-serif;
+
+// Область просмотра
+
+$vp-tablet: 1023px;
+$vp-mobile: 767px;
+
+// Анимация
+
+$transition-300: ease-in 0.3s;
